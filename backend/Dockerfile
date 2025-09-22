@@ -7,6 +7,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends build-essential
 
 COPY ./app /app/app
 COPY requirements.txt /app/requirements.txt
+COPY .env .env
 
 
 RUN python -m pip install --upgrade pip
